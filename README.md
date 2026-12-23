@@ -1,7 +1,7 @@
 ### Streamlining IT Investment Reporting
 *Message from the Office of Management and Budget, Office of the Federal Chief Information Officer*
 
-We are taking action to simplify IT investment reporting – focusing on core statutory requirements while reducing agency burden. For more information, please read the [Federal CIO’s Letter to the American Taxpayer](https://itdashboard.gov).
+We are taking action to simplify IT investment reporting – focusing on core statutory requirements while reducing agency burden.
 
 
 If agencies have any questions, please reach out to your assigned Desk Officer within OMB’s Office of the Federal CIO.
